@@ -1,0 +1,22 @@
+{
+  "name": "Daily Value",
+  "short_name": "Daily Value",
+  "description": "Track food, micronutrients, fasting and biometrics. Works offline; your data stays on your phone.",
+  "id": "./",
+  "start_url": "./#/diary",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["health", "food", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Diary", "url": "./#/diary", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Fasting", "url": "./#/fasting", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

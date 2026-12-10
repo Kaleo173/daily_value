@@ -1,0 +1,6 @@
+# downloaded USDA source data (rebuilt by tools/build_food_db.py)
+tools/.cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
